@@ -9,4 +9,4 @@ In this case, I have chosen to create a dodge type game with the target audience
 * On starting the player should be given the game’s instructions and objective.
 * The player’s name can only consist of letters. 
 * The number of lives a player can have is 5.
-* The level of difficulty will increase as the player’s score gets higher. (This means both the dragons will speed up and the fairy will slow down). This intern will increase the players in-game ‘level’.
+* The level of difficulty will increase as the player’s score gets higher. (This means the speed of the various villans will increase). This intern will increase the players in-game ‘level’.
