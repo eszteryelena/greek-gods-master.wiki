@@ -1,43 +1,45 @@
 ### Pseudocode
-Pseudocode is the notation which is a simplified version of code. In my case my Pseudocode will write the simplified, (English) version of what my code is actually doing. This is the basic outline: 
+_Pseudocode is the notation which is a simplified version of code. In my case my Pseudocode will write the simplified, (English) version of what my code is actually doing. This is the basic outline: _
 
-Load the Beginning form,
-When the name has been typed in and it is appropriate, 
-And the play button is clicked, then load the select character form,
+_Load the Beginning form,_
+_When the name has been typed in and it is appropriate, _
+_And the play button is clicked, then load the select character form,_
 
-If Megara is selected then make the character to play as Megara
-Or if Hercules is selected then the user will play as Hercules
-Then load the Level One Form
+_If Megara is selected then make the character to play as Megara_
+_Or if Hercules is selected then the user will play as Hercules_
+_Then load the Level One Form_
 
-Load the primary screen.
-Declare the variables that will be used.
-Display the objective
-When loaded enable all the timers to start the game.
+_Load the primary screen._
+_Declare the variables that will be used._
+_Display the objective_
+_When loaded enable all the timers to start the game._
 
-Repeat
-Move villain across the screen.
-Move the player’s character up and down in response to the mouse movement.
-If a villain reaches the right of the screen then
-Place villain at the left of the screen
-	Increase score by 1.
-	Display the score.
+_Repeat_
+_Move villain across the screen._
+_Move the player’s character up and down in response to the mouse movement._
+_If a villain reaches the right of the screen then_
+_Place villain at the left of the screen_
+	_Increase score by 1._
+	_Display the score._
 
-If a villain hits the player’s fairy then
-	Decrease lives by 1
-	Display the lives
+_If a villain hits the player’s fairy then_
+	_Decrease lives by 1_
+	_Display the lives_
 
-If players score is equal to a certain amount then
-Stop the timers, and pause the game,
-Hide the form 
-Open a map which corresponds the level that the player is up to
-Close the level one form
+_If players score is equal to a certain amount then_
+_Stop the timers, and pause the game,_
+_Hide the form _
+_Open a map which corresponds the level that the player is up to_
+_Close the level one form_
  
-When the player clicks begin on the level that they are up to
-The map will hide,
-Level one will reopen and the speed of the villain, the villain image and background will change o correspond with the level
-The map will close
+_When the player clicks begin on the level that they are up to_
+_The map will hide,_
+_Level one will reopen and the speed of the villain, the villain image and background will change o correspond with the level_
+_The map will close_
 
-Repeat Until the User reaches level twelve and completes the quest
-Or the user clicks quit  
-Or the user runs out of lives and they lose the game
-Then the game will close or the user can play again
+_Repeat Until the User reaches level twelve and completes the quest_
+_Or the user clicks quit  _
+_Or the user runs out of lives and they lose the game_
+_Then the game will close or the user can play again_
+
+###wireframe
