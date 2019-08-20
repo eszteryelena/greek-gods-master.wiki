@@ -10,3 +10,10 @@ In this case, I have chosen to create a dodge type game with the target audience
 * The player’s name can only consist of letters. 
 * The number of lives a player can have is 5.
 * The level of difficulty will increase as the player’s score gets higher. (This means the speed of the various villans will increase). This intern will increase the players in-game ‘level’.
+
+# Inputs and outputs, and variables
+* Inputs are the information that is operated on by the player. The outputs are the parts that are processed by the system. Variables are elements that can take on more than one value during the game. And the processing is the parts of the game that need to be plugged through the system to produce an outcome. These four features determine how the game looks to the individual player. For my game these are: 
+* Inputs: Player’s name, mouse click to start and stop game, pressing up arrow and down arrow keys to move the fairy up and down to avoid the dragons.
+* Outputs: Display player’s name, score, number of lives, and level. The Dragons will also move horizontally towards the fairy and the fairy will move up and down to avoid such dragons.
+* Variables: The score as an integer, lives as integer, level as an integer, fairy as an Image, areaVillain, (the dragon)  as a rectangle (plus more as the game is developed)
+* Processing:  The program needs to use a timer to move the dragons across the game area (PnlFairy). The program also needs to check for collisions between the fairy and the dragons, whether the dragons have reached the right of the game area. Then update the score, levels and lives as appropriate. If a certain score is reached the dragons’ speed will be increased, or the fairies speed slowed down. Another timer will be used to animate the fairy moving. The program needs to scan for a Key Down event to see whether the up and down arrows are being pressed to move the fairy. (I also have a Key Up event to check when a key is released. This enables smooth movement using the arrow keys.)
