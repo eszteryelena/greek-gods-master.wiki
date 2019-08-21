@@ -43,3 +43,4 @@ _Or the user runs out of lives and they lose the game_
 _Then the game will close or the user can play again_
 
 ###wireframe
+![wire-frame](https://user-images.githubusercontent.com/51724731/63393940-79e43d80-c411-11e9-950d-4a091cffdb45.png)
