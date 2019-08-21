@@ -13,7 +13,7 @@ _Load the primary screen._
 _Declare the variables that will be used._
 _Display the objective_
 _When loaded enable all the timers to start the game._
-
+![](file:///C:/Users/Owner/Documents/School/computers/c%23/2019/wire-frame.png)
 _Repeat_
 _Move villain across the screen._
 _Move the player’s character up and down in response to the mouse movement._
